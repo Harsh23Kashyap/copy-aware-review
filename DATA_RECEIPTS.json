@@ -1,0 +1,24 @@
+[
+  {
+    "id": 722,
+    "name": "pol",
+    "version": "2",
+    "url": "https://openml.org/data/v1/download/53256/pol.arff",
+    "bytes": 1717399,
+    "sha256": "dbc9afb1850a4ab0f4a2251f0b54b3147137a0952bc49820f234eead558c4b0b",
+    "md5": "8628cbca40de295c1c091dedf78c0be3",
+    "source_license_label": "Public",
+    "target": "binaryClass"
+  },
+  {
+    "id": 44080,
+    "name": "electricity",
+    "version": "10",
+    "url": "https://openml.org/data/v1/download/22103176/electricity.arff",
+    "bytes": 2549230,
+    "sha256": "a4e39952f560e87e551f8c446fc88ff0d0d28d6e8d790dd13b3118aa2fcb9ce9",
+    "md5": "b81b0ea36e63cd56c38c16bae1096850",
+    "source_license_label": "Public",
+    "target": "class"
+  }
+]

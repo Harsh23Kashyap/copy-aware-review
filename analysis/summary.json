@@ -1,0 +1,445 @@
+{
+  "primary": {
+    "difference_found_per100reviews": 13.9,
+    "paired_ci95": [
+      12.2,
+      15.5
+    ],
+    "paired_blocks": [
+      13,
+      18,
+      13,
+      13,
+      13,
+      15,
+      17,
+      17,
+      11,
+      9
+    ],
+    "scope": "Descriptive overlapping-split bootstrap, not independent population CI"
+  },
+  "cohorts": {
+    "722-m1": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 85.8,
+          "found_by_seed": [
+            90,
+            87,
+            85,
+            84,
+            83
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8778666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.9248471073053028
+        },
+        "group": {
+          "mean_flips_found": 85.8,
+          "found_by_seed": [
+            90,
+            87,
+            85,
+            84,
+            83
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8778666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 85.8,
+          "found_by_seed": [
+            90,
+            87,
+            85,
+            84,
+            83
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8778666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.9248471073053028
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8642,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 1000.0,
+      "group_coverage_by_seed": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sibling_vote_fraction": 0.0
+    },
+    "722-m2": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 82.8,
+          "found_by_seed": [
+            86,
+            83,
+            81,
+            82,
+            82
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8762666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.8996842829222844
+        },
+        "group": {
+          "mean_flips_found": 83.6,
+          "found_by_seed": [
+            88,
+            85,
+            82,
+            81,
+            82
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8757333333333331,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 85.8,
+          "found_by_seed": [
+            90,
+            87,
+            85,
+            84,
+            83
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8778666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.9248471073053028
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8642,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 1000.0,
+      "group_coverage_by_seed": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sibling_vote_fraction": 0.6322379652686406
+    },
+    "722-m4": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 71.8,
+          "found_by_seed": [
+            77,
+            69,
+            72,
+            71,
+            70
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8740666666666665,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.7593653686319479
+        },
+        "group": {
+          "mean_flips_found": 0.0,
+          "found_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_reviewed": 0.0,
+          "mean_repaired_accuracy": 0.8660666666666665,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 85.8,
+          "found_by_seed": [
+            90,
+            87,
+            85,
+            84,
+            83
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8778666666666666,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": 0.9248471073053028
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.8642,
+          "mean_baseline_accuracy": 0.8660666666666665,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 0.0,
+      "group_coverage_by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sibling_vote_fraction": 0.9503635353170317
+    },
+    "44080-m1": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 45.8,
+          "found_by_seed": [
+            38,
+            50,
+            52,
+            43,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7371333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.4465650221151177
+        },
+        "group": {
+          "mean_flips_found": 45.8,
+          "found_by_seed": [
+            38,
+            50,
+            52,
+            43,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7371333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 45.8,
+          "found_by_seed": [
+            38,
+            50,
+            52,
+            43,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7371333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.4465650221151177
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7353333333333334,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 1000.0,
+      "group_coverage_by_seed": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sibling_vote_fraction": 0.0
+    },
+    "44080-m2": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 42.4,
+          "found_by_seed": [
+            38,
+            46,
+            46,
+            37,
+            45
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7367333333333332,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.39790834009448756
+        },
+        "group": {
+          "mean_flips_found": 44.8,
+          "found_by_seed": [
+            40,
+            48,
+            49,
+            41,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7363333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 45.8,
+          "found_by_seed": [
+            38,
+            50,
+            52,
+            43,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7371333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.4465650221151177
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7353333333333334,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 1000.0,
+      "group_coverage_by_seed": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sibling_vote_fraction": 0.6322379652686406
+    },
+    "44080-m4": {
+      "blocks": 5,
+      "policies": {
+        "row": {
+          "mean_flips_found": 32.0,
+          "found_by_seed": [
+            23,
+            33,
+            35,
+            32,
+            37
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7363333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.30421037496519127
+        },
+        "group": {
+          "mean_flips_found": 0.0,
+          "found_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_reviewed": 0.0,
+          "mean_repaired_accuracy": 0.7360666666666666,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        },
+        "dedup": {
+          "mean_flips_found": 45.8,
+          "found_by_seed": [
+            38,
+            50,
+            52,
+            43,
+            46
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7371333333333333,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": 0.4465650221151177
+        },
+        "random": {
+          "mean_flips_found": 9.8,
+          "found_by_seed": [
+            7,
+            6,
+            18,
+            9,
+            9
+          ],
+          "mean_reviewed": 100.0,
+          "mean_repaired_accuracy": 0.7353333333333334,
+          "mean_baseline_accuracy": 0.7360666666666666,
+          "mean_average_precision": null
+        }
+      },
+      "mean_group_coverage": 0.0,
+      "group_coverage_by_seed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sibling_vote_fraction": 0.9503635353170317
+    }
+  },
+  "lr_warnings": 0
+}

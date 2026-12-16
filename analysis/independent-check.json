@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "blocks": 30,
+  "recomputed_group_scores": 30000,
+  "row_tree_replays": 60,
+  "full_retraining": false,
+  "scope": "Independent rawmask/predictioncount/rankingandheldoutaccuracychecks;first/lasttreesof30rowforestsretrained(60/32000trees). Same sklearnprimitives; not independent full ensemble retraining.",
+  "results_sha256": "9dff1fe5f7179762337c993698986547e479999e61bffcf3c677e84cb0cab43a"
+}
